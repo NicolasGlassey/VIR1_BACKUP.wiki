@@ -7,4 +7,6 @@ A policy allows a set of rules to be applied to automate the creation and remova
 
 ## Links
 To test the functionality we have created a policy for snapshots and another for AMIs.
-Here are the links to how to proceed
+Here are the links to how to proceed :
+
+[Snapshot policy](https://github.com/antbou/VIR1_BACKUP/wiki/Creation-of-a-DLM-policy-for-Snapshot)
