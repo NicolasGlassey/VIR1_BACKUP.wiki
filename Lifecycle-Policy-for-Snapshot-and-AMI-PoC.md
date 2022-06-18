@@ -10,3 +10,5 @@ To test the functionality we have created a policy for snapshots and another for
 Here are the links to how to proceed :
 
 [Snapshot policy](https://github.com/antbou/VIR1_BACKUP/wiki/Creation-of-a-DLM-policy-for-Snapshot)
+
+[AMI policy](https://github.com/antbou/VIR1_BACKUP/wiki/Creation-of-a-DLM-policy-for-AMIs)
