@@ -4,7 +4,7 @@ Welcome to the VIR1_BACKUP wiki!
 
 [Lifecycle Policy for Snapshot and AMI PoC](wiki/Lifecycle-Policy-for-Snapshot-and-AMI-PoC)
 
-## purpose
+## Purpose
 Your development team will have the goal of archiving an existing infrastructure, both for legal and practical reasons. Example of features to develop:
 
 * Archive all instances of a vpc.
