@@ -1,7 +1,16 @@
 Welcome to the VIR1_BACKUP wiki!
 
+# Dev Team Backup and Archive
+
 [Lifecycle Policy for Snapshot and AMI PoC](wiki/Lifecycle-Policy-for-Snapshot-and-AMI-PoC)
 
+## purpose
+Your development team will have the goal of archiving an existing infrastructure, both for legal and practical reasons. Example of features to develop:
+
+Archive all instances of a vpc.
+Extract images for import into vm ware.
+Perform a backup rotation (beyond a certain duration, delete the backup).
+Delete a whole vpc.
 
 ## To find instance from an AMI
 We have not found a direct way provided by AWS to find the source of an AMI.
