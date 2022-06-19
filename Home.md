@@ -47,4 +47,6 @@ The VIR1_CORE package is currently only implemented in AMIHelper and InstanceHel
 # Diagram
 [[https://github.com/antbou/VIR1_BACKUP/blob/develop/documentation/ClassDiagram.png|alt=Diagram]]
 
+At the moment we do not have a sufficiently complex sequence to justify the use of a sequence diagram.
+
 
