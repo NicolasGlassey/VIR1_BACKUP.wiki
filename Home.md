@@ -16,6 +16,7 @@ Your development team will have the goal of archiving an existing infrastructure
 
 ### AMI
 **Find instance from an AMI**
+
 We have not found a direct way provided by AWS to find the source of an AMI.
 
 The solution was to store the ID of the instance in a "source" tag for our AMI. In this way it is possible to apply a filter by indicating the instance ID
@@ -26,6 +27,19 @@ The solution was to store the ID of the instance in a "source" tag for our AMI. 
 During the process of creating an AMI, a snapshot is automatically taken by AWS.
 On deleting an AMI with "DeregisterImageCommand", the AMI is deleted but not the snapshot linked to it.
 
+### Snapshot
+**Create multiple snapshot**
+
+We failed to create several snapshots during the tests because of an error generated during the creation of a second one.
+Here is the Error : SnapshotCreationPerVolumeRateExceeded
+
+**Side effect**
+A test is not valid because it has no more snapshots to delete 
+
+**Possible soulution**
+* Changed the type of volume that currently does not allow to create several snapshots simultaneously 
+* Imposed an interval of 15 seconds between each creation to be sure that the previous snapshot is not in creation anymore
+* Used the create-snapshots function to create multiple snapshots at once
 ### VIR1_CORE
 
 The VIR1_CORE package is currently only implemented in AMIHelper and InstanceHelper. The Exists method and the logger are well used
