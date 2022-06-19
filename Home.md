@@ -45,6 +45,6 @@ A test is not valid because it has no more snapshots to delete
 The VIR1_CORE package is currently only implemented in AMIHelper and InstanceHelper. The Exists method and the logger are well used
 
 # Diagram
-[Class Diagram](documentation/ClassDiagram.png)
+[[https://github.com/antbou/VIR1_BACKUP/blob/develop/documentation/ClassDiagram.png|alt=Diagram]]
 
 
