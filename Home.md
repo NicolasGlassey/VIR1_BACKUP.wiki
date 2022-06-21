@@ -50,8 +50,8 @@ Here is the Error : SnapshotCreationPerVolumeRateExceeded
 A test is not valid because it has no more snapshots to delete 
 
 **Possible soulution**
-* Changed the type of volume that currently does not allow to create several snapshots simultaneously 
-* Imposed an interval of 15 seconds between each creation to be sure that the previous snapshot is not in creation anymore. deduction based on the reading of this documentation : [ConcurrentSnapshotLimitExceeded](https://aws.amazon.com/premiumsupport/knowledge-center/ebs-snapshot-stuck/)
+* Changed the type of volume that currently does not allow to create several snapshots simultaneously.Deduction based on the reading of this documentation : [ConcurrentSnapshotLimitExceeded](https://aws.amazon.com/premiumsupport/knowledge-center/ebs-snapshot-stuck/) 
+* Imposed an interval of 15 seconds between each creation to be sure that the previous snapshot is not in creation anymore. Deduction based on the reading of the same documentation than the first solution : [ConcurrentSnapshotLimitExceeded](https://aws.amazon.com/premiumsupport/knowledge-center/ebs-snapshot-stuck/)
 * Used the [create-snapshots](https://docs.aws.amazon.com/cli/latest/reference/ec2/create-snapshots.html) function to create multiple snapshots at once
 ### VIR1_CORE
 
