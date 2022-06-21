@@ -14,6 +14,19 @@ Your development team will have the goal of archiving an existing infrastructure
 
 ## Technical aspect
 
+### Jest - Timeout
+
+By default, a test should not exceed 5000 ms.
+When the test exceeds 5000 ms, an exception is thrown: "Timeout - Async callback was not invoked within the 5000 ms timeout specified by jest.setTimeout."
+
+To solve this error, you must increase the time. 
+
+```
+test("test", async () => {
+ ...
+}, 10000)
+```
+
 ### AMI
 **Find instance from an AMI**
 
